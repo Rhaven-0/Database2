@@ -1,0 +1,22 @@
+Handles PDO connection
+
+example:
+// class Database {
+//     private $host = "localhost";
+//     private $db_name = "apartment_finder";
+//     private $username = "root";
+//     private $password = "";
+
+//     public function connect() {
+//         try {
+//             $pdo = new PDO(
+//                 "mysql:host=$this->host;dbname=$this->db_name",
+//                 $this->username,
+//                 $this->password
+//             );
+//             return $pdo;
+//         } catch (PDOException $e) {
+//             die("DB Error: " . $e->getMessage());
+//         }
+//     }
+// }

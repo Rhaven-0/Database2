@@ -1,0 +1,20 @@
+Handles all database queries
+
+
+example 
+require_once "../app/config/database.php";
+
+class Listing {
+    private $conn;
+
+    public function __construct() {
+        $db = new Database();
+        $this->conn = $db->connect();
+    }
+
+    public function getAllListings() {
+        $stmt = $this->conn->prepare("SELECT * FROM listings");
+        $stmt->execute();
+        return $stmt->fetchAll(PDO::FETCH_ASSOC);
+    }
+}

@@ -1,0 +1,12 @@
+pure html + small php
+
+example :
+
+<h1>Available Apartments</h1>
+
+<?php foreach ($data as $item): ?>
+    <div>
+        <h3><?= $item['title'] ?></h3>
+        <p><?= $item['price'] ?></p>
+    </div>
+<?php endforeach; ?>

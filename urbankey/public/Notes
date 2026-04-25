@@ -1,0 +1,19 @@
+// this consists of  accessible browser (entry point)
+
+index.php
+
+assets/
+    |--css/
+    |--js/
+    |--image/
+
+example 
+
+//public/index.php:
+
+//require_once "../app/config/database.php";
+//require_once "../app/controllers/ListingController.php";
+
+//$controller = new ListingController();
+//$controller->index();
+

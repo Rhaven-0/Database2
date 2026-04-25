@@ -1,0 +1,27 @@
+Controls flow of the app
+
+
+example use:
+
+require_once "../app/models/Listing.php";
+
+class ListingController {
+    public function index() {
+        $listing = new Listing();
+        $data = $listing->getAllListings();
+
+        require "../app/views/listings/index.php";
+    }
+}
+
+---------------------------------------------------------------
+Handles login/register
+
+app/controllers/authcontroller.php: 
+class AuthController {
+    public function login() {
+        // validate input
+        // check DB
+        // start session
+    }
+}
